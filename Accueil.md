@@ -1,1 +1,0 @@
-Vous retrouverez ici la documentation technique du modèle documentaire, pour les modélisateurs, ainsi que la documentation d'usage, pour les auteurs.
