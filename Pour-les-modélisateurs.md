@@ -1,9 +1,10 @@
+# Modèle documentaire
 
-# Versions
+## Versions
 
 Topaze Scenari 4.1 - v1.4.017
-SVN : Sources trouvées pour v1.4.017 - dernière mise à jour début 2016
-Lien vers la question sur forum Scenari
+SVN : [Sources trouvées pour v1.4.017](http://scenari-platform.org/svn/topaze/branches/1.4-sc41/) - dernière mise à jour début 2016
+[Lien vers la question sur forum Scenari](https://forums.scenari.org/t/scenaribuilder-creer-des-balises-dont-la-representation-depend-dune-variable-topaze/2673/4)
 
 
 ----------
@@ -24,7 +25,7 @@ Les transformer lists sont en vrac en haut de fichier.
 
 Chaque type de bloc, gauche ou droite, à son propre uiwidget pour gérer l’ordonnancement des éléments HTML (dans academic/gen/_web/widg/util)
 
-Le style associé aux éléments html personnage (_ti, _co) sont à la fin du transf.css du modèle, situé dans case/gen/progress/web/caseWeb.skin.doss
+Le style associé aux éléments html personnage (_ti, _co) sont à la fin du *transf.css* du modèle, situé dans case/gen/progress/web/caseWeb.skin.doss
 
 
 ----------
@@ -37,7 +38,7 @@ Remplacement du thème par défaut dans case/gen/progress/web/caseWeb.skin.doss.
 
 Plus de position absolute pour les différentes barres, layout normal. Etapes en bas, barre de navigation.
 
-Corrections bugs
+**Corrections bugs**
 Suppression du redimensionnement des maps html en fonction de la taille de la fenetre.
 Dans resizeMgr.js (case/gen/_web/wdt/util/resizer/resizerMgr.doss/resizeMgr.js), environ lignes 79 et 112, commenter les deux lignes de réaffectation des variables vCo*.
 
@@ -45,6 +46,7 @@ Dans resizeMgr.js (case/gen/_web/wdt/util/resizer/resizerMgr.doss/resizeMgr.js),
     // MAEN - Suppression du redimensionnement par rapport aux marges du tplCo avec le tplMain (ne marche que pour la position absolue)
     // vCoWidth = vCoWidth - (scCoLib.toInt(pCo.offsetLeft) + scCoLib.toInt(pCo.offsetRight));
     // vCoHeight = vCoHeight - (scCoLib.toInt(pCo.offsetTop) + scCoLib.toInt(pCo.offsetBottom) + scCoLib.toInt(pOpts.zneTop));
+
 
 -----
 
